@@ -1,0 +1,17 @@
+{
+  "name": "teste-wdio",
+  "type": "module",
+  "devDependencies": {
+    "@wdio/cli": "^9.20.0",
+    "@wdio/local-runner": "^9.20.0",
+    "@wdio/mocha-framework": "^9.20.0",
+    "@wdio/spec-reporter": "^9.20.0",
+    "appium-uiautomator2-driver": "^6.8.0",
+    "package-directory": "^0.2.3"
+  },
+  "scripts": {
+    "appium": "npx appium --base-path / --port 4723",
+    "test": "wdio run ./wdio.conf.js"
+  }
+}
+
